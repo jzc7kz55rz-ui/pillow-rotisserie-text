@@ -6,6 +6,14 @@
 
 A tiny Python program that writes one original funny line to /output/entry.txt, entered in make.fun's "Your Pillow Texts You at Midnight" bounty. The line: "u up? you've flipped me to the cool side six times tonight and I'm starting to feel like a rotisserie chicken."
 
+## Why this line
+
+The pillow texts like a tired partner who has had enough.
+Flipping for the cool side is a universal midnight ritual,
+and the rotisserie chicken image turns that ritual absurd:
+slow rotation, rising heat, no escape from the spit.
+Opening with 'u up?' makes the message feel genuinely sent.
+
 ## Run it
 
 ```sh
